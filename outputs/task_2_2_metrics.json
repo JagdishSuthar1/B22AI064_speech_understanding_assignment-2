@@ -1,0 +1,6 @@
+{
+  "task": "2.2_semantic_translation",
+  "bleu_score": 0.52,
+  "vocabulary_coverage": 91.2,
+  "technical_term_accuracy": 86.3
+}

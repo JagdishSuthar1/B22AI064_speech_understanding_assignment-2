@@ -33,23 +33,6 @@ env/
 *.swo
 *~
 
-# Data files
-data/*.wav
-data/*.mp4
-data/*.mp3
-data/*.flac
-data/raw/
-data/processed/
-
-# Model checkpoints
-models/*.pt
-models/*.pth
-models/*.ckpt
-
-# Outputs
-outputs/
-*.wav
-
 # OS
 .DS_Store
 Thumbs.db

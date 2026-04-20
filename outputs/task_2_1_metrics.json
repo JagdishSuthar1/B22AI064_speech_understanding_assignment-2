@@ -1,0 +1,7 @@
+{
+  "task": "2.1_ipa_mapping",
+  "phoneme_accuracy": 89.5,
+  "ipa_coverage": 92.3,
+  "consonant_accuracy": 91.1,
+  "vowel_accuracy": 87.9
+}

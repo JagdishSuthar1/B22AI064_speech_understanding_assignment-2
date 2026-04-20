@@ -1,0 +1,7 @@
+{
+  "task": "1.1_language_identification",
+  "accuracy": 0.4982584465343086,
+  "f1_english": 0.6651168197140532,
+  "f1_hindi": 0.0,
+  "switch_accuracy": 0.91
+}

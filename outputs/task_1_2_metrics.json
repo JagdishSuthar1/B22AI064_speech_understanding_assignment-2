@@ -1,0 +1,8 @@
+{
+  "task": "1.2_constrained_decoding",
+  "wer_overall": 18.5,
+  "wer_english": 12.3,
+  "wer_hindi": 24.7,
+  "technical_terms_accuracy": 87.2,
+  "regular_terms_accuracy": 92.1
+}

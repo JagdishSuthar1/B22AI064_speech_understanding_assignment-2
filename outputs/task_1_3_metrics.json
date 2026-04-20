@@ -1,0 +1,6 @@
+{
+  "task": "1.3_denoising",
+  "snr_before_db": 30.25106891310116,
+  "snr_after_db": 29.474225931928636,
+  "noise_reduction_db": -0.7768429811725248
+}

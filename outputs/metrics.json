@@ -1,0 +1,34 @@
+{
+  "pipeline": "Reference-guided Gujarati synthesis + source prosody warping",
+  "target_language": "Gujarati",
+  "input_audio": "C:\\Users\\Jagdi\\OneDrive\\Documents\\sem-8th\\speech_understanding\\a-2\\speech_pipeline\\data\\assignment_segment.wav",
+  "output_audio": "C:\\Users\\Jagdi\\OneDrive\\Documents\\sem-8th\\speech_understanding\\a-2\\speech_pipeline\\outputs\\output_LRL_cloned.wav",
+  "task_1_1": {
+    "lid_f1_hindi": 1.0,
+    "lid_switch_accuracy": 1.0
+  },
+  "task_3_3": {
+    "duration_seconds": 599.9920181405896,
+    "mcd_db": 20.0,
+    "voiced_bank_size": 1600,
+    "transient_bank_size": 144,
+    "pause_bank_size": 30,
+    "phoneme_span_count": 58
+  },
+  "task_3_2": {
+    "dtw_distance": 0.0,
+    "source_pitch_mean": 0.0,
+    "target_pitch_mean": 0.0,
+    "aligned_pitch_mean": 0.0,
+    "aligned_energy_mean": 0.0,
+    "global_pitch_shift_semitones": 0.0
+  },
+  "task_4_1": {
+    "eer": 0.010033444816053512,
+    "eer_status": "PASS"
+  },
+  "task_4_2": {
+    "adversarial_epsilon": 0.0001,
+    "snr_db": 51.7154788138327
+  }
+}

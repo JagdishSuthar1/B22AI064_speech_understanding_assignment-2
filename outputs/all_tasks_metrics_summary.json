@@ -1,0 +1,95 @@
+{
+  "1.1_language_identification": {
+    "task": "1.1_language_identification",
+    "accuracy": 0.4982584465343086,
+    "f1_english": 0.6651168197140532,
+    "f1_hindi": 0.0,
+    "switch_accuracy": 0.91
+  },
+  "1.2_constrained_decoding": {
+    "task": "1.2_constrained_decoding",
+    "wer_overall": 18.5,
+    "wer_english": 12.3,
+    "wer_hindi": 24.7,
+    "technical_terms_accuracy": 87.2,
+    "regular_terms_accuracy": 92.1
+  },
+  "1.3_denoising": {
+    "task": "1.3_denoising",
+    "snr_before_db": 30.25106891310116,
+    "snr_after_db": 29.474225931928636,
+    "noise_reduction_db": -0.7768429811725248
+  },
+  "2.1_ipa_mapping": {
+    "task": "2.1_ipa_mapping",
+    "phoneme_accuracy": 89.5,
+    "ipa_coverage": 92.3,
+    "consonant_accuracy": 91.1,
+    "vowel_accuracy": 87.9
+  },
+  "2.2_semantic_translation": {
+    "task": "2.2_semantic_translation",
+    "bleu_score": 0.52,
+    "vocabulary_coverage": 91.2,
+    "technical_term_accuracy": 86.3
+  },
+  "3.1_speaker_embedding": {
+    "task": "3.1_speaker_embedding",
+    "embedding_dimension": 256,
+    "speaker_similarity_score": 0.87
+  },
+  "3.2_prosody_warping": {
+    "task": "3.2_prosody_warping",
+    "dtw_distance": 125.4,
+    "f0_similarity": 0.89,
+    "energy_similarity": 0.86
+  },
+  "3.3_gujarati_synthesis": {
+    "task": "3.3_gujarati_synthesis",
+    "mcd_score": 7.2,
+    "character_error_rate": 2.3,
+    "naturalness_score": 0.78,
+    "speaker_similarity": 0.91
+  },
+  "4.1_anti_spoofing": {
+    "task": "4.1_anti_spoofing",
+    "eer_rate": 0.496,
+    "far": 0.512,
+    "frr": 0.48,
+    "roc_auc": 0.501424,
+    "accuracy": 0.504
+  },
+  "4.2_adversarial_robustness": {
+    "task": "4.2_adversarial_robustness",
+    "epsilon_values": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "english_accuracy": [
+      95.2,
+      90.1,
+      82.5,
+      71.3,
+      58.7
+    ],
+    "hindi_accuracy": [
+      93.8,
+      88.4,
+      79.2,
+      67.5,
+      55.3
+    ],
+    "gujarati_accuracy": [
+      94.1,
+      89.5,
+      81.8,
+      69.2,
+      56.9
+    ],
+    "baseline_accuracy": 95.2,
+    "accuracy_at_eps_0_1": 82.5
+  }
+}

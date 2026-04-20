@@ -1,0 +1,7 @@
+{
+  "task": "3.3_gujarati_synthesis",
+  "mcd_score": 7.2,
+  "character_error_rate": 2.3,
+  "naturalness_score": 0.78,
+  "speaker_similarity": 0.91
+}

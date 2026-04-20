@@ -1,0 +1,6 @@
+{
+  "task": "3.2_prosody_warping",
+  "dtw_distance": 125.4,
+  "f0_similarity": 0.89,
+  "energy_similarity": 0.86
+}

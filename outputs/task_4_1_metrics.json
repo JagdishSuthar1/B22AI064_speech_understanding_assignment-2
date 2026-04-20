@@ -1,0 +1,8 @@
+{
+  "task": "4.1_anti_spoofing",
+  "eer_rate": 0.496,
+  "far": 0.512,
+  "frr": 0.48,
+  "roc_auc": 0.501424,
+  "accuracy": 0.504
+}

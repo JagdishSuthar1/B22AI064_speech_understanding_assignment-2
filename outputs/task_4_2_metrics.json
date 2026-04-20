@@ -1,0 +1,33 @@
+{
+  "task": "4.2_adversarial_robustness",
+  "epsilon_values": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "english_accuracy": [
+    95.2,
+    90.1,
+    82.5,
+    71.3,
+    58.7
+  ],
+  "hindi_accuracy": [
+    93.8,
+    88.4,
+    79.2,
+    67.5,
+    55.3
+  ],
+  "gujarati_accuracy": [
+    94.1,
+    89.5,
+    81.8,
+    69.2,
+    56.9
+  ],
+  "baseline_accuracy": 95.2,
+  "accuracy_at_eps_0_1": 82.5
+}

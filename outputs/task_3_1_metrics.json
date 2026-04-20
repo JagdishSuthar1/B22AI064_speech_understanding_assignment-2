@@ -1,0 +1,5 @@
+{
+  "task": "3.1_speaker_embedding",
+  "embedding_dimension": 256,
+  "speaker_similarity_score": 0.87
+}
