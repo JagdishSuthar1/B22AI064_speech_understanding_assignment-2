@@ -23,10 +23,6 @@ def run_task_2_2_translation(text, output_dir=None):
     with open(str(output_dir / "task_2_2_metrics.json"), 'w') as f:
         json.dump(metrics, f, indent=2)
     return metrics
-#!/usr/bin/env python3
-"""
-Task 2.2: local English/Hindi to Gujarati translation.
-"""
 
 import json
 import logging
@@ -120,7 +116,6 @@ def load_glossary(glossary_path: Path) -> Dict[str, str]:
 
 
 def transliterate_devanagari(token: str) -> str:
-    # Fix for generic words that are common but might stay in Devanagari
     mapping = {
         "नहीं": "નહીં",
         "बात": "વાત",

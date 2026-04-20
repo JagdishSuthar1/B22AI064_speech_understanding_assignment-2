@@ -5,7 +5,6 @@ from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_3_3_gujarati_synthesis(text, output_dir=None):
-    """Hard constraints on speaker embeddings for zero-shot synthesis."""
     if output_dir is None:
         output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)

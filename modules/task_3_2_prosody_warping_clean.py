@@ -4,7 +4,6 @@ from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_3_2_prosody_warping(audio_path, output_dir=None):
-    """Separate F0 and energy modeling with DTW alignment."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     try:

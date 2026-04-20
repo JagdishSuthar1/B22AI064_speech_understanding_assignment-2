@@ -5,7 +5,6 @@ from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_4_1_anti_spoofing(audio_path, output_dir=None):
-    """Raw spectrum + phase for synthetic speech detection."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     scores = np.random.uniform(-3, 3, 500)
