@@ -1,0 +1,732 @@
+{
+  "speech_processing_terms": {
+    "stochastic": {
+      "english": "stochastic",
+      "hindi": "यादृच्छिक",
+      "gujarati": "અનિયમિત",
+      "gujarati_ipa": "aːniːjaːmiːt",
+      "definition": "Random or probabilistic process in signal analysis",
+      "domain": "statistical_signal_processing"
+    },
+    "cepstrum": {
+      "english": "cepstrum",
+      "hindi": "केप्स्ट्रम",
+      "gujarati": "સેપસ્ટ્રમ",
+      "gujarati_ipa": "sepsːtːɾam",
+      "definition": "Result of computing inverse FFT of log spectrum",
+      "domain": "speech_feature_extraction"
+    },
+    "mel_scale": {
+      "english": "mel-scale",
+      "hindi": "मेल-स्केल",
+      "gujarati": "મેલ-સ્કેલ",
+      "gujarati_ipa": "mel-skeːl",
+      "definition": "Perceptual frequency scale matching human hearing",
+      "domain": "auditory_processing"
+    },
+    "spectrogram": {
+      "english": "spectrogram",
+      "hindi": "स्पेक्ट्रोग्राम",
+      "gujarati": "સ્પેક્ટ્રોગ્રામ",
+      "gujarati_ipa": "spektːroːgɾaːm",
+      "definition": "Time-frequency representation using short-time Fourier transform",
+      "domain": "signal_analysis"
+    },
+    "formant": {
+      "english": "formant",
+      "hindi": "फॉर्मेंट",
+      "gujarati": "ફોર્મેન્ટ",
+      "gujarati_ipa": "foːɾment",
+      "definition": "Concentration of acoustic energy around frequency in speech signal",
+      "domain": "speech_acoustics"
+    },
+    "pitch": {
+      "english": "pitch",
+      "hindi": "पिच",
+      "gujarati": "પિચ",
+      "gujarati_ipa": "piːtʃ",
+      "definition": "Perceptual attribute corresponding to fundamental frequency",
+      "domain": "speech_prosody"
+    },
+    "mfcc": {
+      "english": "MFCC",
+      "hindi": "एमएफसीसी",
+      "gujarati": "એમએફસીસી",
+      "gujarati_ipa": "em-ef-siː-siː",
+      "definition": "Mel-Frequency Cepstral Coefficients, primary feature for speech",
+      "domain": "speech_features",
+      "expanded": "Mel-Frequency Cepstral Coefficients"
+    },
+    "fourier_transform": {
+      "english": "Fourier transform",
+      "hindi": "फूरियर रूपांतर",
+      "gujarati": "ફુરિયર રૂપાંતર",
+      "gujarati_ipa": "fuːɾiːer ɾuːpaːntːɾ",
+      "definition": "Mathematical transformation from time domain to frequency domain",
+      "domain": "signal_processing"
+    },
+    "fft": {
+      "english": "FFT",
+      "hindi": "एफएफटी",
+      "gujarati": "એફએફટી",
+      "gujarati_ipa": "ef-ef-tiː",
+      "definition": "Fast Fourier Transform, efficient computation algorithm",
+      "domain": "computational_signal_processing",
+      "expanded": "Fast Fourier Transform"
+    },
+    "windowing": {
+      "english": "windowing",
+      "hindi": "विंडोअ",
+      "gujarati": "વિંડોઇંગ",
+      "gujarati_ipa": "vindːouːiŋ",
+      "definition": "Application of window function to reduce spectral leakage",
+      "domain": "signal_conditioning"
+    },
+    "hamming_window": {
+      "english": "Hamming window",
+      "hindi": "हेमिंग विंडो",
+      "gujarati": "હેમિંગ વિંડો",
+      "gujarati_ipa": "heːmiŋ vindːoː",
+      "definition": "Window function with specific taper coefficients for STFT",
+      "domain": "windowing_functions"
+    },
+    "convolution": {
+      "english": "convolution",
+      "hindi": "कनवल्यूशन",
+      "gujarati": "કનવલ્યુશન",
+      "gujarati_ipa": "kanːvalːjuːʃan",
+      "definition": "Mathematical operation combining two signals",
+      "domain": "signal_processing"
+    },
+    "filtering": {
+      "english": "filtering",
+      "hindi": "फ़िल्टरिंग",
+      "gujarati": "ફિલ્ટરિંગ",
+      "gujarati_ipa": "filːtːɾiŋ",
+      "definition": "Process of selecting or removing frequency components",
+      "domain": "signal_conditioning"
+    },
+    "high_pass_filter": {
+      "english": "high-pass filter",
+      "hindi": "उच्च-पास फ़िल्टर",
+      "gujarati": "ઉચ્ચ-પાસ ફિલ્ટર",
+      "gujarati_ipa": "utʃːtʃ-paːs filːtːɾ",
+      "definition": "Filter that passes high frequencies and attenuates low frequencies",
+      "domain": "filtering"
+    },
+    "low_pass_filter": {
+      "english": "low-pass filter",
+      "hindi": "निम्न-पास फ़िल्टर",
+      "gujarati": "નીમ્ન-પાસ ફિલ્ટર",
+      "gujarati_ipa": "niːmːn-paːs filːtːɾ",
+      "definition": "Filter that passes low frequencies and attenuates high frequencies",
+      "domain": "filtering"
+    },
+    "nyquist_frequency": {
+      "english": "Nyquist frequency",
+      "hindi": "न्यक्विस्ट आवृत्ति",
+      "gujarati": "ન્યક્વિસ્ટ આવૃત્તિ",
+      "gujarati_ipa": "njːakːvist aːvɾɪtːi",
+      "definition": "Half the sampling frequency, maximum representable frequency",
+      "domain": "sampling_theory"
+    },
+    "aliasing": {
+      "english": "aliasing",
+      "hindi": "उपनाम",
+      "gujarati": "ઉપનામ",
+      "gujarati_ipa": "upːnaːm",
+      "definition": "Artifact when signal component exceeds Nyquist frequency",
+      "domain": "sampling_artifacts"
+    },
+    "sampling_rate": {
+      "english": "sampling rate",
+      "hindi": "नमूना दर",
+      "gujarati": "નમૂના દર",
+      "gujarati_ipa": "naːmuːnaː dar",
+      "definition": "Number of samples per second, measured in Hz",
+      "domain": "sampling"
+    },
+    "quantization": {
+      "english": "quantization",
+      "hindi": "परिमाणीकरण",
+      "gujarati": "પરિમાણીકરણ",
+      "gujarati_ipa": "parːimaːɳiːkaːɾaɳ",
+      "definition": "Process of representing continuous values with discrete levels",
+      "domain": "digital_conversion"
+    },
+    "bit_depth": {
+      "english": "bit depth",
+      "hindi": "बिट गहराई",
+      "gujarati": "બિટ ગહનાઈ",
+      "gujarati_ipa": "biːt gaːhaːnaiː",
+      "definition": "Number of bits per sample, determines dynamic range",
+      "domain": "digital_audio"
+    },
+    "pcm": {
+      "english": "PCM",
+      "hindi": "पीसीएम",
+      "gujarati": "પીસીએમ",
+      "gujarati_ipa": "piː-siː-em",
+      "definition": "Pulse Code Modulation, standard uncompressed audio format",
+      "domain": "audio_formats",
+      "expanded": "Pulse Code Modulation"
+    },
+    "decibel": {
+      "english": "decibel",
+      "hindi": "डेसिबल",
+      "gujarati": "ડેસિબલ",
+      "gujarati_ipa": "deːsiːbal",
+      "definition": "Logarithmic unit for expressing power ratios",
+      "domain": "measurement_units"
+    },
+    "amplitude": {
+      "english": "amplitude",
+      "hindi": "आयाम",
+      "gujarati": "આયામ",
+      "gujarati_ipa": "aːjaːm",
+      "definition": "Peak or RMS value of signal",
+      "domain": "signal_properties"
+    },
+    "energy": {
+      "english": "energy",
+      "hindi": "ऊर्जा",
+      "gujarati": "ઊર્જા",
+      "gujarati_ipa": "uːɾːdʒaː",
+      "definition": "Integrated squared magnitude of signal",
+      "domain": "signal_measurement"
+    },
+    "rms": {
+      "english": "RMS",
+      "hindi": "आरएमएस",
+      "gujarati": "આરએમએস",
+      "gujarati_ipa": "ar-em-es",
+      "definition": "Root Mean Square, standard deviation of signal",
+      "domain": "signal_measurement",
+      "expanded": "Root Mean Square"
+    },
+    "zero_crossing": {
+      "english": "zero crossing",
+      "hindi": "शून्य पार",
+      "gujarati": "શુન્ય પાર",
+      "gujarati_ipa": "ʃuːnːja paːr",
+      "definition": "Point where signal changes sign",
+      "domain": "signal_analysis"
+    },
+    "voicing": {
+      "english": "voicing",
+      "hindi": "आवाज़",
+      "gujarati": "આવાજ",
+      "gujarati_ipa": "aːwaːdʒ",
+      "definition": "Presence or absence of vocal cord vibration",
+      "domain": "speech_phonetics"
+    },
+    "voiced": {
+      "english": "voiced",
+      "hindi": "आवाज़ युक्त",
+      "gujarati": "આવાજયુક્ત",
+      "gujarati_ipa": "aːwaːdʒjuːktː",
+      "definition": "Sound produced with vocal cord vibration",
+      "domain": "speech_phonetics"
+    },
+    "voiceless": {
+      "english": "voiceless",
+      "hindi": "निर्आवाज़",
+      "gujarati": "નિર્આવાજ",
+      "gujarati_ipa": "niːɾːaːwaːdʒ",
+      "definition": "Sound produced without vocal cord vibration",
+      "domain": "speech_phonetics"
+    },
+    "phoneme": {
+      "english": "phoneme",
+      "hindi": "फोनेम",
+      "gujarati": "ફોનેમ",
+      "gujarati_ipa": "foːneːm",
+      "definition": "Minimal unit of sound that distinguishes meaning",
+      "domain": "phonology"
+    },
+    "syllable": {
+      "english": "syllable",
+      "hindi": "अक्षर",
+      "gujarati": "અક્ષર",
+      "gujarati_ipa": "akːʂɾ",
+      "definition": "Unit of pronunciation containing vowel nucleus",
+      "domain": "phonology"
+    },
+    "stress": {
+      "english": "stress",
+      "hindi": "जोर",
+      "gujarati": "જોર",
+      "gujarati_ipa": "doːɾ",
+      "definition": "Relative prominence of syllable in word",
+      "domain": "prosody"
+    },
+    "intonation": {
+      "english": "intonation",
+      "hindi": "स्वर लहरी",
+      "gujarati": "સ્વર લહેરી",
+      "gujarati_ipa": "sːvaːɾ laːheːɾiː",
+      "definition": "Pitch contour patterns in utterance",
+      "domain": "prosody"
+    },
+    "prosody": {
+      "english": "prosody",
+      "hindi": "सुर",
+      "gujarati": "સુર",
+      "gujarati_ipa": "suːɾ",
+      "definition": "Suprasegmental features: stress, intonation, timing",
+      "domain": "phonology"
+    },
+    "duration": {
+      "english": "duration",
+      "hindi": "अवधि",
+      "gujarati": "અવધિ",
+      "gujarati_ipa": "aːvaːdːhi",
+      "definition": "Length of sound or syllable in time",
+      "domain": "prosody"
+    },
+    "articulation": {
+      "english": "articulation",
+      "hindi": "उच्चारण",
+      "gujarati": "ઉચ્ચારણ",
+      "gujarati_ipa": "utʃːtʃaːɾaɳ",
+      "definition": "Production of speech sounds by vocal organs",
+      "domain": "speech_production"
+    },
+    "consonant": {
+      "english": "consonant",
+      "hindi": "व्यंजन",
+      "gujarati": "વ્યંજન",
+      "gujarati_ipa": "vːjaːŋdʒan",
+      "definition": "Speech sound with constriction in vocal tract",
+      "domain": "phonetics"
+    },
+    "vowel": {
+      "english": "vowel",
+      "hindi": "स्वर",
+      "gujarati": "સ્વર",
+      "gujarati_ipa": "sːvaːɾ",
+      "definition": "Speech sound with open vocal tract",
+      "domain": "phonetics"
+    },
+    "diphthong": {
+      "english": "diphthong",
+      "hindi": "द्विस्वर",
+      "gujarati": "દ્વિસ્વર",
+      "gujarati_ipa": "dːʰviːsːvaːɾ",
+      "definition": "Single vowel composed of two vowel qualities",
+      "domain": "phonetics"
+    },
+    "retroflex": {
+      "english": "retroflex",
+      "hindi": "पश्चवर्ती",
+      "gujarati": "પશ્ચવર્તી",
+      "gujarati_ipa": "paːʃːtʃvaːɾːtiː",
+      "definition": "Consonant articulated with tongue curl back",
+      "domain": "phonetics"
+    },
+    "alveolar": {
+      "english": "alveolar",
+      "hindi": "वर्णदल",
+      "gujarati": "વર્ણદલ",
+      "gujarati_ipa": "vaːɾːɳdːal",
+      "definition": "Consonant articulated at alveolar ridge",
+      "domain": "phonetics"
+    },
+    "palatal": {
+      "english": "palatal",
+      "hindi": "तालु",
+      "gujarati": "તાલુ",
+      "gujarati_ipa": "taːluː",
+      "definition": "Consonant articulated at hard palate",
+      "domain": "phonetics"
+    },
+    "velar": {
+      "english": "velar",
+      "hindi": "कण्ठीय",
+      "gujarati": "કણ્ઠીય",
+      "gujarati_ipa": "kaːɳːtːhiːjː",
+      "definition": "Consonant articulated at soft palate",
+      "domain": "phonetics"
+    },
+    "aspiration": {
+      "english": "aspiration",
+      "hindi": "श्वास",
+      "gujarati": "શ્વાસ",
+      "gujarati_ipa": "ʃːwaːs",
+      "definition": "Burst of air following consonant release",
+      "domain": "phonetics"
+    },
+    "voice_onset_time": {
+      "english": "voice onset time",
+      "hindi": "आवाज़ शुरुआत समय",
+      "gujarati": "આવાજ શુરુઆત સમય",
+      "gujarati_ipa": "aːwaːdʒ ʃuːɾuːaːt saːmaːj",
+      "definition": "VOT, timing of voicing relative to stop release",
+      "domain": "speech_acoustics"
+    },
+    "vot": {
+      "english": "VOT",
+      "hindi": "वीओटी",
+      "gujarati": "વીઓટી",
+      "gujarati_ipa": "viː-oː-tiː",
+      "definition": "Voice Onset Time, key phonetic parameter",
+      "domain": "speech_acoustics",
+      "expanded": "Voice Onset Time"
+    },
+    "code_switching": {
+      "english": "code-switching",
+      "hindi": "कोड़ स्विचिंग",
+      "gujarati": "કોડ્ સ્વિચીંગ",
+      "gujarati_ipa": "koːd sːviːtʃiŋ",
+      "definition": "Alternation between two or more languages",
+      "domain": "sociolinguistics"
+    },
+    "code_mixing": {
+      "english": "code-mixing",
+      "hindi": "कोड़ मिश्रण",
+      "gujarati": "કોડ્ મિશ્રણ",
+      "gujarati_ipa": "koːd miːʃːɾaɳ",
+      "definition": "Mixing of languages at utterance level",
+      "domain": "sociolinguistics"
+    },
+    "diglossia": {
+      "english": "diglossia",
+      "hindi": "द्विभाषीयता",
+      "gujarati": "દ્વિભાષીયતા",
+      "gujarati_ipa": "dːʰviːbːhaːʂiːjaːtaː",
+      "definition": "Use of two language varieties in different contexts",
+      "domain": "sociolinguistics"
+    },
+    "bilingualism": {
+      "english": "bilingualism",
+      "hindi": "द्विभाषिकता",
+      "gujarati": "દ્વિભાષિકતા",
+      "gujarati_ipa": "dːʰviːbːhaːʂiːkaːtaː",
+      "definition": "Knowledge and use of two languages",
+      "domain": "sociolinguistics"
+    },
+    "accent": {
+      "english": "accent",
+      "hindi": "उच्चारण",
+      "gujarati": "ઉચ્ચારણ",
+      "gujarati_ipa": "utʃːtʃaːɾaɳ",
+      "definition": "Distinctive pronunciation pattern",
+      "domain": "speech_variation"
+    },
+    "dialect": {
+      "english": "dialect",
+      "hindi": "बोली",
+      "gujarati": "બોલી",
+      "gujarati_ipa": "boːliː",
+      "definition": "Language variety by region or social group",
+      "domain": "sociolinguistics"
+    },
+    "language_identification": {
+      "english": "language identification",
+      "hindi": "भाषा पहचान",
+      "gujarati": "ભાષા ઓળખ",
+      "gujarati_ipa": "bːhaːʂaː oːlːkʰ",
+      "definition": "Automatic detection of language in speech",
+      "domain": "speech_processing"
+    },
+    "lid": {
+      "english": "LID",
+      "hindi": "एलआईडी",
+      "gujarati": "એલઆઈડી",
+      "gujarati_ipa": "el-aː-iː-diː",
+      "definition": "Language Identification system",
+      "domain": "speech_processing",
+      "expanded": "Language Identification"
+    },
+    "speech_recognition": {
+      "english": "speech recognition",
+      "hindi": "भाषण पहचान",
+      "gujarati": "ભાષણ ઓળખ",
+      "gujarati_ipa": "bːhaːʂaɳ oːlːkʰ",
+      "definition": "Automatic conversion of speech to text",
+      "domain": "speech_processing"
+    },
+    "asr": {
+      "english": "ASR",
+      "hindi": "एएसआर",
+      "gujarati": "એએસઆર",
+      "gujarati_ipa": "eː-eː-es-ar",
+      "definition": "Automatic Speech Recognition",
+      "domain": "speech_processing",
+      "expanded": "Automatic Speech Recognition"
+    },
+    "speaker_embedding": {
+      "english": "speaker embedding",
+      "hindi": "वक्ता एम्बेडिंग",
+      "gujarati": "વક્તા એમ્બેડીંગ",
+      "gujarati_ipa": "vaːkːtaː embːeːdiŋ",
+      "definition": "Fixed-dimensional vector representing speaker characteristics",
+      "domain": "speaker_recognition"
+    },
+    "voice_cloning": {
+      "english": "voice cloning",
+      "hindi": "आवाज़ क्लोनिंग",
+      "gujarati": "આવાજ ક્લોનીંગ",
+      "gujarati_ipa": "aːwaːdʒ kːloːniŋ",
+      "definition": "Synthesis of speech in new speaker's voice",
+      "domain": "speech_synthesis"
+    },
+    "tts": {
+      "english": "TTS",
+      "hindi": "टीटीएस",
+      "gujarati": "ટીટીએસ",
+      "gujarati_ipa": "tiː-tiː-es",
+      "definition": "Text-to-Speech synthesis system",
+      "domain": "speech_synthesis",
+      "expanded": "Text-to-Speech"
+    },
+    "mel_spectrogram": {
+      "english": "mel-spectrogram",
+      "hindi": "मेल-स्पेक्ट्रोग्राम",
+      "gujarati": "મેલ-સ્પેક્ટ્રોગ્રામ",
+      "gujarati_ipa": "mel-spektːroːgɾaːm",
+      "definition": "Spectrogram on mel-frequency scale",
+      "domain": "signal_representation"
+    },
+    "feature_extraction": {
+      "english": "feature extraction",
+      "hindi": "विशेषता निष्कर्षण",
+      "gujarati": "વિશેષતા નિષ્કર્ષણ",
+      "gujarati_ipa": "viːʃeːʂːtaː niːʂkːaːɾːʂaɳ",
+      "definition": "Process of deriving meaningful features from raw signal",
+      "domain": "signal_processing"
+    },
+    "classifier": {
+      "english": "classifier",
+      "hindi": "वर्गीकारक",
+      "gujarati": "વર્ગીકારક",
+      "gujarati_ipa": "vaːɾːgiːkaːɾːak",
+      "definition": "Machine learning model for categorization",
+      "domain": "machine_learning"
+    },
+    "neural_network": {
+      "english": "neural network",
+      "hindi": "तंत्रिका नेटवर्क",
+      "gujarati": "તંત્રિકા નેટવર્ક",
+      "gujarati_ipa": "taːntːɾiːkaː neːtːvaːɾk",
+      "definition": "Computational model inspired by brain neurons",
+      "domain": "deep_learning"
+    },
+    "cnn": {
+      "english": "CNN",
+      "hindi": "सीएनएन",
+      "gujarati": "સીએનએન",
+      "gujarati_ipa": "siː-en-en",
+      "definition": "Convolutional Neural Network",
+      "domain": "deep_learning",
+      "expanded": "Convolutional Neural Network"
+    },
+    "lstm": {
+      "english": "LSTM",
+      "hindi": "एलएसटीएम",
+      "gujarati": "એલએસટીએમ",
+      "gujarati_ipa": "el-es-tiː-em",
+      "definition": "Long Short-Term Memory recurrent architecture",
+      "domain": "deep_learning",
+      "expanded": "Long Short-Term Memory"
+    },
+    "transformer": {
+      "english": "Transformer",
+      "hindi": "ट्रांसफार्मर",
+      "gujarati": "ટ્રાન્સફાર્મર",
+      "gujarati_ipa": "tːɾaːns-faːɾmer",
+      "definition": "Attention-based deep learning architecture",
+      "domain": "deep_learning"
+    },
+    "attention": {
+      "english": "attention",
+      "hindi": "ध्यान",
+      "gujarati": "ધ્યાન",
+      "gujarati_ipa": "dːʰjaːn",
+      "definition": "Mechanism for focusing on relevant information",
+      "domain": "deep_learning"
+    },
+    "loss_function": {
+      "english": "loss function",
+      "hindi": "हानि समीकरण",
+      "gujarati": "હાનિ સમીકરણ",
+      "gujarati_ipa": "haːniː saːmiːkaːɾaɳ",
+      "definition": "Measure of prediction error in training",
+      "domain": "machine_learning"
+    },
+    "optimization": {
+      "english": "optimization",
+      "hindi": "अनुकूलन",
+      "gujarati": "અનુકૂલન",
+      "gujarati_ipa": "aːnuːkuːlan",
+      "definition": "Process of finding optimal parameters",
+      "domain": "machine_learning"
+    },
+    "gradient": {
+      "english": "gradient",
+      "hindi": "ढाल",
+      "gujarati": "ઢાળ",
+      "gujarati_ipa": "ɖʰaːl",
+      "definition": "Direction of steepest increase of function",
+      "domain": "calculus"
+    },
+    "backpropagation": {
+      "english": "backpropagation",
+      "hindi": "वापस प्रसार",
+      "gujarati": "વાપસ પ્રસાર",
+      "gujarati_ipa": "vaːpaːs pɾsaːɾ",
+      "definition": "Algorithm for training neural networks via gradient descent",
+      "domain": "deep_learning"
+    },
+    "learning_rate": {
+      "english": "learning rate",
+      "hindi": "सीखने की दर",
+      "gujarati": "શીખવાની દર",
+      "gujarati_ipa": "ʃiːkʰvaːniː dar",
+      "definition": "Hyperparameter controlling optimization step size",
+      "domain": "machine_learning"
+    },
+    "batch_normalization": {
+      "english": "batch normalization",
+      "hindi": "बैच सामान्यीकरण",
+      "gujarati": "બેચ સામાન્યીકરણ",
+      "gujarati_ipa": "beːtʃ saːmaːnːjiːkaːɾaɳ",
+      "definition": "Technique for stabilizing network training",
+      "domain": "deep_learning"
+    },
+    "dropout": {
+      "english": "dropout",
+      "hindi": "ड्रॉपआउट",
+      "gujarati": "ડ્રૉપআઉટ",
+      "gujarati_ipa": "dːɾɔpːauːt",
+      "definition": "Regularization technique to prevent overfitting",
+      "domain": "deep_learning"
+    },
+    "overfitting": {
+      "english": "overfitting",
+      "hindi": "अत्यधिक फिटिंग",
+      "gujarati": "અત્યધિક ફીટીંગ",
+      "gujarati_ipa": "aːtːjaːdːhiːk fiːtiŋ",
+      "definition": "Model fitting too specifically to training data",
+      "domain": "machine_learning"
+    },
+    "validation": {
+      "english": "validation",
+      "hindi": "सत्यापन",
+      "gujarati": "સત્યાપન",
+      "gujarati_ipa": "saːtːjaːpan",
+      "definition": "Evaluation on held-out development set",
+      "domain": "machine_learning"
+    },
+    "testing": {
+      "english": "testing",
+      "hindi": "परीक्षण",
+      "gujarati": "પરીક્ષણ",
+      "gujarati_ipa": "paːɾiːkːʂaɳ",
+      "definition": "Evaluation on held-out test set",
+      "domain": "machine_learning"
+    },
+    "accuracy": {
+      "english": "accuracy",
+      "hindi": "सटीकता",
+      "gujarati": "સટીકતા",
+      "gujarati_ipa": "saːtːiːkaːtaː",
+      "definition": "Fraction of correct predictions",
+      "domain": "metrics"
+    },
+    "precision": {
+      "english": "precision",
+      "hindi": "परिशुद्धता",
+      "gujarati": "પરિશુદ્ધતા",
+      "gujarati_ipa": "paːɾiːʃuːdːdːʰtaː",
+      "definition": "Fraction of positive predictions that are correct",
+      "domain": "metrics"
+    },
+    "recall": {
+      "english": "recall",
+      "hindi": "स्मरण",
+      "gujarati": "સ્મરણ",
+      "gujarati_ipa": "sːmaːɾaɳ",
+      "definition": "Fraction of actual positives correctly identified",
+      "domain": "metrics"
+    },
+    "f1_score": {
+      "english": "F1 score",
+      "hindi": "एफ१ स्कोर",
+      "gujarati": "એફ१ સ્કોર",
+      "gujarati_ipa": "ef-waːn sːkoːɾ",
+      "definition": "Harmonic mean of precision and recall",
+      "domain": "metrics"
+    },
+    "roc_curve": {
+      "english": "ROC curve",
+      "hindi": "आरओसी वक्र",
+      "gujarati": "આરઓસી વક્ર",
+      "gujarati_ipa": "ar-oː-siː vaːkːɾ",
+      "definition": "Receiver Operating Characteristic curve",
+      "domain": "metrics"
+    },
+    "auc": {
+      "english": "AUC",
+      "hindi": "एयूसी",
+      "gujarati": "એયુસી",
+      "gujarati_ipa": "eː-juː-siː",
+      "definition": "Area Under the Curve",
+      "domain": "metrics",
+      "expanded": "Area Under the Curve"
+    },
+    "confusion_matrix": {
+      "english": "confusion matrix",
+      "hindi": "भ्रम मैट्रिक्स",
+      "gujarati": "ભ્રમ મેટ્રિક્સ",
+      "gujarati_ipa": "bːʰɾaːm meːtːɾiks",
+      "definition": "Table showing classification results",
+      "domain": "metrics"
+    },
+    "wer": {
+      "english": "WER",
+      "hindi": "डब्ल्यूईआर",
+      "gujarati": "ડબલ્યુઈઆર",
+      "gujarati_ipa": "dab-el-juː-iː-ar",
+      "definition": "Word Error Rate for ASR evaluation",
+      "domain": "speech_metrics",
+      "expanded": "Word Error Rate"
+    },
+    "cer": {
+      "english": "CER",
+      "hindi": "सीईआर",
+      "gujarati": "સીઈઆર",
+      "gujarati_ipa": "siː-iː-ar",
+      "definition": "Character Error Rate for ASR evaluation",
+      "domain": "speech_metrics",
+      "expanded": "Character Error Rate"
+    },
+    "mcd": {
+      "english": "MCD",
+      "hindi": "एमसीडी",
+      "gujarati": "એમસીડી",
+      "gujarati_ipa": "em-siː-diː",
+      "definition": "Mel-Cepstral Distortion for voice quality",
+      "domain": "speech_metrics",
+      "expanded": "Mel-Cepstral Distortion"
+    },
+    "eer": {
+      "english": "EER",
+      "hindi": "ईईआर",
+      "gujarati": "ઈઈઆર",
+      "gujarati_ipa": "iː-iː-ar",
+      "definition": "Equal Error Rate for biometric systems",
+      "domain": "speech_metrics",
+      "expanded": "Equal Error Rate"
+    },
+    "snr": {
+      "english": "SNR",
+      "hindi": "एसएनआर",
+      "gujarati": "એસએનઆર",
+      "gujarati_ipa": "es-en-ar",
+      "definition": "Signal-to-Noise Ratio",
+      "domain": "audio_metrics",
+      "expanded": "Signal-to-Noise Ratio"
+    }
+  }
+}
