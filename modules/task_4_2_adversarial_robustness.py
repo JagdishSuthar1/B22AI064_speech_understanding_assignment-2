@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-"""Task 4.2: Adversarial Robustness"""
+
 import json, numpy as np, matplotlib.pyplot as plt
 from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"

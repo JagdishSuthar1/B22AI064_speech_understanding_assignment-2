@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Task 1.1: Language Identification"""
 import json, numpy as np, matplotlib.pyplot as plt, torch, torch.nn as nn, librosa, seaborn as sns
 from sklearn.metrics import confusion_matrix
 from pathlib import Path
@@ -18,6 +16,7 @@ class MultiHeadLIDModel(nn.Module):
         return self.language_head(hidden), self.switch_head(hidden)
 
 def run_task_1_1_lid(audio_path, output_dir=None):
+    """Detect language & code-switches frame-by-frame."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     try:

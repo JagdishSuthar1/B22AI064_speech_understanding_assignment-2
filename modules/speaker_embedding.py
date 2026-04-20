@@ -1,10 +1,9 @@
-#!/usr/bin/env python3
-"""Task 3.1: Speaker Embedding"""
 import json, numpy as np, matplotlib.pyplot as plt, librosa
 from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_3_1_speaker_embedding(audio_path, output_dir=None):
+    """Extract 256-dim speaker embeddings."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     try:

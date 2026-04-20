@@ -1,14 +1,3 @@
-"""
-UTILITY MODULE - Centralized Audio Processing, ML Utilities, Logging
-
-Consolidates all repeating logic used across modules:
-- Audio loading and normalization
-- Feature extraction (STFT, MFCC, Mel, Energy)
-- Metrics computation (SNR, F1, etc.)
-- Model save/load patterns
-- Logging setup
-"""
-
 import logging
 import subprocess
 from pathlib import Path
@@ -17,10 +6,6 @@ import librosa
 import soundfile as sf
 import torch
 import torch.nn as nn
-
-# ============================================================================
-# LOGGING SETUP (replaces repeated logging.basicConfig() in each script)
-# ============================================================================
 
 def setup_logging(name, level=logging.INFO):
     """
@@ -48,9 +33,6 @@ def setup_logging(name, level=logging.INFO):
     return logger
 
 
-# ============================================================================
-# AUDIO LOADING & NORMALIZATION (used in 5+ places)
-# ============================================================================
 
 def load_audio(audio_path, sr=None, mono=True):
     """
@@ -106,10 +88,6 @@ def normalize_audio(audio, target_max=0.95, min_threshold=1e-8):
         return audio
 
 
-# ============================================================================
-# STFT & SPECTROGRAM OPERATIONS (used in denoising, feature extraction)
-# ============================================================================
-
 def compute_stft(audio, n_fft=512, hop_length=160, **kwargs):
     """
     Compute Short-Time Fourier Transform consistently
@@ -148,11 +126,6 @@ def compute_istft(mag, phase, hop_length=160):
     D = mag * np.exp(1j * phase)
     audio = librosa.istft(D, hop_length=hop_length)
     return audio
-
-
-# ============================================================================
-# FEATURE EXTRACTION (MFCC, Mel, Energy - repeated in multiple places)
-# ============================================================================
 
 def extract_mfcc_features(audio, sr, n_mfcc=13, n_fft=2048, hop_length=512):
     """
@@ -247,10 +220,6 @@ def extract_energy(audio, sr, frame_length=0.025, frame_shift=0.010):
     return energy_db, time
 
 
-# ============================================================================
-# METRICS COMPUTATION (SNR, WER, etc.)
-# ============================================================================
-
 def compute_snr(signal, noise):
     """
     Compute Signal-to-Noise Ratio
@@ -270,11 +239,6 @@ def compute_snr(signal, noise):
     snr_db = 10 * np.log10(snr_linear)
     
     return snr_db
-
-
-# ============================================================================
-# MODEL UTILITIES (save/load pattern - standardize across all models)
-# ============================================================================
 
 class BaseModel(nn.Module):
     """
@@ -314,9 +278,6 @@ class BaseModel(nn.Module):
         return self.to(device)
 
 
-# ============================================================================
-# DOWNLOAD UTILITIES (existing function - keep)
-# ============================================================================
 
 def download_and_extract_audio(url, start_time, end_time, output_path):
     """

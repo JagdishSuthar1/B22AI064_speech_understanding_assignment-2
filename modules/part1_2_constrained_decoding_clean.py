@@ -1,10 +1,9 @@
-#!/usr/bin/env python3
-"""Task 1.2: Constrained Decoding"""
 import json, numpy as np, matplotlib.pyplot as plt
 from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_1_2_constrained_decoding(output_dir=None, audio_path=None):
+    """Weighted WER: 3x penalty for technical terms."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(1, 2, figsize=(14, 5))

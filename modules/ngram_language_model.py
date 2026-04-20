@@ -1,15 +1,3 @@
-#!/usr/bin/env python3
-"""
-TOP-TIER N-GRAM LANGUAGE MODEL
-
-✔ Interpolated N-gram (uni + bi + tri)
-✔ Backoff smoothing
-✔ Context-aware scoring
-✔ Robust tokenization
-✔ Log-prob stability
-✔ Ready for decoding integration
-"""
-
 import math
 import logging
 import re

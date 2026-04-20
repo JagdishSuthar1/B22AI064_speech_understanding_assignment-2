@@ -1,11 +1,11 @@
-#!/usr/bin/env python3
-"""Task 1.3: Audio Denoising"""
+
 import json, numpy as np, matplotlib.pyplot as plt, librosa
 from scipy import signal
 from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_1_3_denoising(audio_path, output_dir=None):
+    """Spectral subtraction with phase preservation."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     try:

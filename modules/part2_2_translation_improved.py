@@ -1,10 +1,9 @@
-#!/usr/bin/env python3
-"""Task 2.2: Semantic Translation"""
 import json, matplotlib.pyplot as plt
 from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_2_2_translation(text, output_dir=None):
+    """Glossary-aware translation with embedding injection."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(1, 2, figsize=(14, 5))

@@ -1,10 +1,10 @@
-#!/usr/bin/env python3
-"""Task 2.1: IPA Mapping"""
+
 import json, matplotlib.pyplot as plt
 from pathlib import Path
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 def run_task_2_1_ipa_mapping(transcript, output_dir=None):
+    """IPA pivot for 3-language phoneme mapping."""
     if output_dir is None: output_dir = OUTPUTS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(1, 2, figsize=(14, 5))

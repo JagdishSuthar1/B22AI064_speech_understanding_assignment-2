@@ -1,9 +1,3 @@
-#!/usr/bin/env python3
-"""
-Speech Course Syllabus & Technical Vocabulary
-For Task 1.2: N-gram Language Model training
-"""
-
 # Core speech processing concepts
 SPEECH_PROCESSING_TERMS = {
     # Fundamental concepts
