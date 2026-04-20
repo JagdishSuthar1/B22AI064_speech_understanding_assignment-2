@@ -62,9 +62,7 @@ Thumbs.db
 *.log
 pipeline.log
 
-# Reports
-reports/
-*.pdf
+
 
 # Temporary
 .DS_Store

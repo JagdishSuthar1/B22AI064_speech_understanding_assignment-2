@@ -1,5 +1,4 @@
-# Cross-Lingual Lecture Translation Pipeline
-
+# Assignment - 2
 Converts English-Hindi code-switched lectures into Gujarati speech while preserving speaker identity and prosody.
 
 ## Quick Overview
